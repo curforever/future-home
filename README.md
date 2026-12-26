@@ -1,22 +1,21 @@
 # 栖 · 未来之家
 
-[实用版 · 108 ㎡](https://curforever.github.io/future-home/practical.html) · [理想版 · 170 ㎡](https://curforever.github.io/future-home/) · [网页实验室](https://curforever.github.io/web-lab/)
+[打开双户型漫游](https://curforever.github.io/future-home/) · [108 ㎡ 实用版](https://curforever.github.io/future-home/?plan=practical) · [网页实验室](https://curforever.github.io/web-lab/)
 
-两套住宅可以在浏览器里旋转、缩放和对照。点左上角的户型名称，在实用版和理想版之间切换。面积按外墙轴线估算，含阳台，仅作空间方案参考。
+点页面左上角的 **108 ㎡ ⇄ 170 ㎡** 即可切换。两套住宅共用同一页面，切换后保留所在房间、风格和日夜。默认是暖木极简，还可以试试墨绿中古、蓝白包豪斯。
 
-## 两种户型
+| 户型 | 日常使用 | 可操作的细节 |
+| --- | --- | --- |
+| [实用版 · 108 ㎡](https://curforever.github.io/future-home/?plan=practical) | 两室一厅一厨一卫，洗烘阳台 | [书房兼客卧](https://curforever.github.io/future-home/?plan=practical&room=guest)有黑粉双人桌，展开榻榻米时两把网椅向桌下收拢 |
+| [理想版 · 170 ㎡](https://curforever.github.io/future-home/) | 南向双卧、主客双卫、独立[电竞房](https://curforever.github.io/future-home/?room=gaming&light=night) | [客卧](https://curforever.github.io/future-home/?room=guest&use=66)以阅读和收纳为主，可以放下投影幕布、拉开客床 |
 
-- [实用版平面](https://curforever.github.io/future-home/practical.html?room=top)为两室一厅一厨一卫加生活阳台。[次卧](https://curforever.github.io/future-home/practical.html?room=guest)把书墙、双人长桌和拉出式客床放在一起。
-- [理想版平面](https://curforever.github.io/future-home/?room=top)保留南向双卧、双卫和独立的[双人电竞房](https://curforever.github.io/future-home/?room=gaming)。主卧带衣柜、飘窗、梳妆区和独立主卫。
+## 试试这些操作
 
-## 浏览方法
+- 手机打开后默认横向展示。右上角可来回切换横竖屏。单指拖动旋转，双指缩放或平移。
+- 电脑上用鼠标左键拖动旋转，右键平移，滚轮缩放。点画面里的房间或底栏名称进入，点顶部准星复位。
+- 在[客卫](https://curforever.github.io/future-home/?room=bath)分别点开两扇镜柜门，推开淋浴门。在[主卫](https://curforever.github.io/future-home/?room=ensuite)试用感应开盖和夜灯。厨房可以开合移门，阳台可以升降晾衣杆。
+- 点相机可保存画面，也可以生成当前户型、房间和视角的分享二维码。
 
-- 手机默认横向显示，顶部的「竖屏」和「横屏」可以来回切换。拖动画面时工具收起，轻点画面可恢复。用双指缩放或平移。
-- 电脑上拖动旋转，右键平移，滚轮调节远近。点选房间可以查看特写，按平面测距可估算直线距离。
-- 在厨房开合玻璃门，在书房展开客床，在阳台升降晾衣架。切换昼夜和材质，可以比较不同光照下的效果。
-- 手机默认使用精简三维模型，「图层」中可以选择高清模型。室内取景使用同一户型的渲染，窗外景观为示意。
-- 手机分享按钮或电脑上的「手机查看」可以生成当前场景的链接。分享前请确认当前户型与视角。
+面积按模型外墙轴线估算，含阳台。室内方案用于空间交流，施工尺寸、管线和排水需结合现场复核。
 
-## 内容与来源
-
-本仓库托管浏览器运行所需的静态成品。建筑布局、室内陈设、交互设计以及第三方素材声明详见 [SOURCES.md](SOURCES.md)。
+本仓库托管可直接浏览的静态成品。美术与第三方素材说明见 [SOURCES.md](SOURCES.md)。
