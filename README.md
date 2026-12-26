@@ -1,17 +1,22 @@
 # 栖 · 未来之家
 
-[打开互动住宅](https://curforever.github.io/future-home/) · [平面与测距](https://curforever.github.io/future-home/?room=top) · [双人电竞房](https://curforever.github.io/future-home/?room=gaming) · [返回网页实验室](https://curforever.github.io/web-lab/)
+[实用版 · 108 ㎡](https://curforever.github.io/future-home/practical.html) · [理想版 · 170 ㎡](https://curforever.github.io/future-home/) · [网页实验室](https://curforever.github.io/web-lab/)
 
-理想版是一套约 170 平方米的双卧双卫住宅。南窗一侧有飘窗、梳妆区和生活阳台，封闭厨房与餐厅以双轨玻璃门分隔。面积按外墙轴线估算，包含阳台，仅作空间体验。
+两套住宅可以在浏览器里旋转、缩放和对照。点左上角的户型名称，在实用版和理想版之间切换。面积按外墙轴线估算，含阳台，仅作空间方案参考。
 
-## 浏览
+## 两种户型
 
-- 手机上默认横向展示。把手机向左转，或用顶部「竖屏」按钮切回。拖动画面时工具收起，轻点画面可恢复。
-- 桌面端拖动旋转，右键平移，滚轮调节远近。点选房间可以查看特写。手机双指可缩放、平移。
-- 在厨房开合移门，在书房展开客床，在主卫体验感应照明，在阳台升降晾衣架。切换昼夜查看两种光照。
-- 「室内取景」展示同一模型的多组渲染视角，可以左右拖动、缩放。三维模型在「立体」中。
-- 分享按钮和二维码会携带当前房间、视角、灯光和家具状态。获得链接的人可以查看这些设置。
+- [实用版平面](https://curforever.github.io/future-home/practical.html?room=top)为两室一厅一厨一卫加生活阳台。[次卧](https://curforever.github.io/future-home/practical.html?room=guest)把书墙、双人长桌和拉出式客床放在一起。
+- [理想版平面](https://curforever.github.io/future-home/?room=top)保留南向双卧、双卫和独立的[双人电竞房](https://curforever.github.io/future-home/?room=gaming)。主卧带衣柜、飘窗、梳妆区和独立主卫。
+
+## 浏览方法
+
+- 手机默认横向显示，顶部的「竖屏」和「横屏」可以来回切换。拖动画面时工具收起，轻点画面可恢复。用双指缩放或平移。
+- 电脑上拖动旋转，右键平移，滚轮调节远近。点选房间可以查看特写，按平面测距可估算直线距离。
+- 在厨房开合玻璃门，在书房展开客床，在阳台升降晾衣架。切换昼夜和材质，可以比较不同光照下的效果。
+- 手机默认使用精简三维模型，「图层」中可以选择高清模型。室内取景使用同一户型的渲染，窗外景观为示意。
+- 手机分享按钮或电脑上的「手机查看」可以生成当前场景的链接。分享前请确认当前户型与视角。
 
 ## 内容与来源
 
-本仓库只托管浏览器运行所需的静态成品。原创建筑布局、室内陈设与交互设计，第三方资源及软件声明详见 [SOURCES.md](SOURCES.md)。
+本仓库托管浏览器运行所需的静态成品。建筑布局、室内陈设、交互设计以及第三方素材声明详见 [SOURCES.md](SOURCES.md)。
