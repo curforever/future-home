@@ -16,6 +16,21 @@
 | 实用版 · 约 108 ㎡ | 两室一厅一厨一卫，洗烘阳台。书房兼客卧放双人桌、开放书架、投影和收纳榻榻米。 | [双人书桌](https://curforever.github.io/future-home/?plan=practical&room=guest&scene=walk&angle=desk) · [南向主卧](https://curforever.github.io/future-home/?plan=practical&room=bed&scene=walk) |
 | 理想版 · 约 170 ㎡ | 朝南双卧、主客双卫和独立双人电竞房。次卧平时用于阅读，留宿时可展开客床。 | [双人电竞房](https://curforever.github.io/future-home/?room=gaming&scene=walk) · [投影与客床](https://curforever.github.io/future-home/?room=guest&scene=walk&angle=desk&use=66&view=-16.5_14.7_1.54_3.325_5.213) |
 
+## 拉开椅子，看看家里好不好走
+
+[170 ㎡ 的餐桌过道](https://curforever.github.io/future-home/?room=dining&scene=walk&angle=aisle&use=65537)　[108 ㎡ 的餐桌过道](https://curforever.github.io/future-home/?plan=practical&room=dining&scene=walk&angle=aisle&use=65537)　[108 ㎡ 书房留宿](https://curforever.github.io/future-home/?plan=practical&room=guest&scene=walk&use=66)
+
+餐厅链接打开时，厨房移门已经打开，两把餐椅拉出了 40 厘米。轻点椅背，或点「收回餐椅」和「拉开餐椅」，从同一位置比较。平时也可从「餐厅」进屋，点「换位置」看过道。
+
+- **170 ㎡**　靠玄关设双人卡座，椅子朝餐边柜拉。卡座背后的入户转角约 1.24 米，椅背到餐边柜台面边缘约 95 厘米。再拉出 10 厘米，柜前就只剩约 85 厘米，端菜时适合一个人通过。主卧门和主卫门错开，衣柜用移门。次卧门边的空调上移 18 厘米，打开房门时能避开出风叶片。
+- **108 ㎡**　双人卡座靠北墙，端菜和回卧室分开走。厨房移门打开约 85 厘米。电视柜到茶几约 1 米，阳台三扇移门叠起后，门框到门扇约 1.43 米。书房展开榻榻米前，一把椅子收进桌下，另一把移到书架旁，床到桌边约 1.03 米。
+
+两套玄关都把常用包挂到鞋架上方。108 ㎡ 的坐垫长约 73 厘米，比原来向屋里移了约 22 厘米，靠门留约 40 厘米放快递。模拟入户时，把门向内打开 90°，假定一人坐在凳子中间、膝脚向前占 40 厘米，另一人连同行李占直径 70 厘米的空间。两套户型的指定路线都能通过。
+
+两套阳台的衣物都挂在靠窗一侧。点开[理想版晾衣架](https://curforever.github.io/future-home/?room=balcony&scene=walk&angle=laundry&use=8)或[实用版晾衣架](https://curforever.github.io/future-home/?plan=practical&room=balcony&scene=walk&angle=laundry&use=8)，可在洗衣机旁试升降。下停时靠过道的最低挂孔距地约 1.88 米，实际停位应按家人的身高和抬手够得到的位置设置。
+
+尺寸按模型中所述位置估算。人、窗帘和临时堆放的物品都会占空间。打开「室内图」会切到固定取景，想试家具请返回模型。
+
 ## 选整屋风格，或自己搭配
 
 点顶部调色盘，选一张客厅缩略图即可换整套。想保留挂画和墙面，就点「自由搭配」，分别选地面、柜体和软装。点「完成」收起面板，点「还原整套」撤销三项自搭。切换户型、日夜和房间都会保留选择。
