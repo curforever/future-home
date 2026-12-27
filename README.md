@@ -9,6 +9,12 @@
 | 实用版 · 约 108 ㎡ | 两室一厅一厨一卫，洗烘阳台。书房兼客卧放双人桌、开放书架、投影和收纳榻榻米。 | [双人书桌](https://curforever.github.io/future-home/?plan=practical&room=guest&scene=walk&angle=desk) · [南向主卧](https://curforever.github.io/future-home/?plan=practical&room=bed&scene=walk) |
 | 理想版 · 约 170 ㎡ | 朝南双卧、主客双卫和独立双人电竞房。次卧平时用于阅读，留宿时可展开客床。 | [双人电竞房](https://curforever.github.io/future-home/?room=gaming&scene=walk) · [投影与客床](https://curforever.github.io/future-home/?room=guest&scene=walk&angle=desk&use=66&view=-16.5_14.7_1.54_3.325_5.213) |
 
+## 近看双人桌面
+
+[170 ㎡ 黑色主机](https://curforever.github.io/future-home/?scene=walk&room=gaming&angle=onyx)　[108 ㎡ 白色主机](https://curforever.github.io/future-home/?plan=practical&scene=walk&room=guest&angle=pearl)　[电竞房夜景](https://curforever.github.io/future-home/?scene=walk&room=gaming&light=night)
+
+进屋后点机箱看侧透、水冷管、显卡和风扇，再点一次切换灯光。也可以点「换位置」逐个看。切换户型时会停在同色主机旁。冷头数字仅为模型装饰。两套方案同时保留了[厨房备餐台](https://curforever.github.io/future-home/?room=kitchen&scene=walk&angle=prep)、[洗烘家政区](https://curforever.github.io/future-home/?plan=practical&room=balcony&scene=walk&angle=laundry)和[淋浴区](https://curforever.github.io/future-home/?room=bath&scene=walk&angle=rail)近景。
+
 ## 从全屋走进房间
 
 - 全屋模型可以拖动旋转，滚轮或双指缩放。点房间或下方名称放大。点准星复位，点「全屋」回到整套住宅。
