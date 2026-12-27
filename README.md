@@ -2,6 +2,13 @@
 
 [打开理想版 170 ㎡](https://curforever.github.io/future-home/)　[打开实用版 108 ㎡](https://curforever.github.io/future-home/?plan=practical)　[备用入口](https://future-residence-100.upbeatpesto16.chatgpt.site/)　[网页实验室](https://curforever.github.io/web-lab/)
 
+两套户型都从客餐厅一侧入户，主卧在东南角。可以先站在玄关里看一眼，再走到卧室门口。
+
+- **实用版 108 ㎡**　[从西北角进门](https://curforever.github.io/future-home/?plan=practical&room=hall&scene=walk&angle=arrival)，经过客厅，沿着[卧室过道](https://curforever.github.io/future-home/?plan=practical&room=bed&scene=walk&angle=passage)向东走。共用卫生间在北侧，房门与主卧错开。
+- **理想版 170 ㎡**　[从餐厅西侧进门](https://curforever.github.io/future-home/?room=hall&scene=walk&angle=arrival)，经过客餐厅和[内廊](https://curforever.github.io/future-home/?room=bed&scene=walk&angle=passage)到主卧。在全屋模型里点东侧坐榻，可以直接进入[窗边阅读区](https://curforever.github.io/future-home/?room=bed&scene=walk&angle=retreat)。
+
+看平面时，绿色「玄关」标签上的箭头表示进门方向。可直接打开[实用版平面](https://curforever.github.io/future-home/?room=top&plan=practical)或[理想版平面](https://curforever.github.io/future-home/?room=top)。
+
 点左上角 **108 ㎡ ⇄ 170 ㎡** 切换户型。日夜和风格随你切换，家具开合分别记在当前页面里。两套户型的同一房间来回切换时，漫游会回到各自上次的站位。
 
 | 户型 | 空间 | 直接进屋 |
@@ -33,7 +40,7 @@
 ## 从全屋走进房间
 
 - 全屋模型可以拖动旋转，滚轮或双指缩放。点房间或下方名称放大。点准星复位，点「全屋」回到整套住宅。
-- 点「进屋漫游」，拖动环顾，轻点看得见的空地向前走。电脑也可以用方向键转头，用 W、A、S、D 走动。家具挡住去路时，改点另一块空地或点「换位置」。点下方房间名可直接换房，点「俯瞰」回到模型。
+- 点「进屋漫游」，拖动环顾，轻点看得见的空地向前走。点房门进出卧室，出门后可以沿内廊走回客餐厅。电脑也可以用方向键转头，用 W、A、S、D 走动。家具挡住去路时，改点另一块空地或点「换位置」。点下方房间名可直接换房，点「俯瞰」回到模型。
 - 可以开合[厨房移门](https://curforever.github.io/future-home/?room=dining&scene=walk)、升降[晾衣架](https://curforever.github.io/future-home/?room=balcony&scene=walk)、分别点开[客卫镜柜](https://curforever.github.io/future-home/?room=bath&scene=walk&angle=basin)的两扇门，或在[主卫](https://curforever.github.io/future-home/?room=ensuite&scene=walk)体验感应开盖和夜灯。
 - 六套风格和自搭方案都支持实时漫游和日夜切换。没有自搭改动的暖木极简另有「室内图」，可看 42 个固定机位的 84 张日夜取景。
 
@@ -45,6 +52,6 @@
 
 iPhone 可用 Safari 打开页面，按 [Apple 的说明](https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/ios)添加至主屏幕。建议从新图标打开一次，在里面完成离线保存。
 
-面积按模型外墙轴线估算，含阳台。作品用于空间交流，施工前应按实际户型复核尺寸与管线。
+面积按模型外墙轴线估算，含阳台。两套方案都按可以调整入户门、外窗和管线的概念户型设计。尺寸仅供交流，施工前须复核原始户型、承重结构、外立面和管线条件。
 
 本仓库托管可以直接浏览的静态成品。美术与第三方素材说明见 [SOURCES.md](SOURCES.md)。
