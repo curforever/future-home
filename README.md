@@ -2,7 +2,7 @@
 
 [打开理想版 170 ㎡](https://curforever.github.io/future-home/)　[打开实用版 108 ㎡](https://curforever.github.io/future-home/?plan=practical)　[备用入口](https://future-residence-100.upbeatpesto16.chatgpt.site/)　[网页实验室](https://curforever.github.io/web-lab/)
 
-两套户型都从客餐厅一侧入户，主卧在东南角。可以先站在玄关里看一眼，再走到卧室门口。
+两套户型都从客餐厅一侧入户，主卧在东南角。可先试走[理想版入户](https://curforever.github.io/future-home/?path=entry)或[实用版餐区](https://curforever.github.io/future-home/?plan=practical&path=meal)。
 
 - **实用版 108 ㎡**　[从西北角进门](https://curforever.github.io/future-home/?plan=practical&room=hall&scene=walk&angle=arrival)，经过客厅，沿着[卧室过道](https://curforever.github.io/future-home/?plan=practical&room=bed&scene=walk&angle=passage)向东走。共用卫生间在北侧，房门与主卧错开。
 - **理想版 170 ㎡**　[从餐厅西侧进门](https://curforever.github.io/future-home/?room=hall&scene=walk&angle=arrival)，经过客餐厅和[内廊](https://curforever.github.io/future-home/?room=bed&scene=walk&angle=passage)到主卧。在全屋模型里点东侧坐榻，可以直接进入[窗边阅读区](https://curforever.github.io/future-home/?room=bed&scene=walk&angle=retreat)。
@@ -16,20 +16,35 @@
 | 实用版 · 约 108 ㎡ | 两室一厅一厨一卫，洗烘阳台。书房兼客卧放双人桌、开放书架、投影和收纳榻榻米。 | [双人书桌](https://curforever.github.io/future-home/?plan=practical&room=guest&scene=walk&angle=desk) · [南向主卧](https://curforever.github.io/future-home/?plan=practical&room=bed&scene=walk) |
 | 理想版 · 约 170 ㎡ | 朝南双卧、主客双卫和独立双人电竞房。次卧平时用于阅读，留宿时可展开客床。 | [双人电竞房](https://curforever.github.io/future-home/?room=gaming&scene=walk) · [投影与客床](https://curforever.github.io/future-home/?room=guest&scene=walk&angle=desk&use=66&view=-16.5_14.7_1.54_3.325_5.213) |
 
-## 拉开椅子，看看家里好不好走
+## 换鞋、端菜、铺床，实际怎么走
 
-[170 ㎡ 的餐桌过道](https://curforever.github.io/future-home/?room=dining&scene=walk&angle=aisle&use=65537)　[108 ㎡ 的餐桌过道](https://curforever.github.io/future-home/?plan=practical&room=dining&scene=walk&angle=aisle&use=65537)　[108 ㎡ 书房留宿](https://curforever.github.io/future-home/?plan=practical&room=guest&scene=walk&use=66)
+点模型旁的「动线」，选一个日常场景。拖动平移，滚轮或双指缩放。点「试走」沿线移动，点「进屋」回到同一场景的 3D 漫游。左上角可以换户型。
 
-餐厅链接打开时，厨房移门已经打开，两把餐椅拉出了 40 厘米。轻点椅背，或点「收回餐椅」和「拉开餐椅」，从同一位置比较。平时也可从「餐厅」进屋，点「换位置」看过道。
+| 想看什么 | 理想版 170 ㎡ | 实用版 108 ㎡ |
+| --- | --- | --- |
+| 一人换鞋，另一人进门 | [餐椅拉开，绕过卡座](https://curforever.github.io/future-home/?path=entry) | [门开 80° 时转弯](https://curforever.github.io/future-home/?plan=practical&path=entry&alt=1) |
+| 从厨房端菜 | [看椅背到餐边柜](https://curforever.github.io/future-home/?path=meal) | [看卡座两端](https://curforever.github.io/future-home/?plan=practical&path=meal) |
+| 书房留宿 | [阅读椅让位](https://curforever.github.io/future-home/?path=guest) | [双椅收拢](https://curforever.github.io/future-home/?plan=practical&path=guest) |
+| 经过客厅去洗衣 | [阳台双杆](https://curforever.github.io/future-home/?path=laundry) | [阳台移门](https://curforever.github.io/future-home/?plan=practical&path=laundry) |
 
-- **170 ㎡**　靠玄关设双人卡座，椅子朝餐边柜拉。卡座背后的入户转角约 1.24 米，椅背到餐边柜台面边缘约 95 厘米。再拉出 10 厘米，柜前就只剩约 85 厘米，端菜时适合一个人通过。主卧门和主卫门错开，衣柜用移门。次卧门边的空调上移 18 厘米，打开房门时能避开出风叶片。
-- **108 ㎡**　双人卡座靠北墙，端菜和回卧室分开走。厨房移门打开约 85 厘米。电视柜到茶几约 1 米，阳台三扇移门叠起后，门框到门扇约 1.43 米。书房展开榻榻米前，一把椅子收进桌下，另一把移到书架旁，床到桌边约 1.03 米。
+点「直径 70 cm」可改用 80 厘米试走。同一场景下圆圈按相同路线移动。触到障碍时会停下并标出虚线，换路线或侧身仍可能通过。门开角度、客床和晾衣架状态改变时，路线也会相应调整。入户模拟假设一人坐在凳子中间，占宽 54 厘米，膝脚前伸 40 厘米。棕色区域表示膝脚位置。
 
-两套玄关都把常用包挂到鞋架上方。108 ㎡ 的坐垫长约 73 厘米，比原来向屋里移了约 22 厘米，靠门留约 40 厘米放快递。模拟入户时，把门向内打开 90°，假定一人坐在凳子中间、膝脚向前占 40 厘米，另一人连同行李占直径 70 厘米的空间。两套户型的指定路线都能通过。
+[试走 170 ㎡ 的窄转弯](https://curforever.github.io/future-home/?path=entry&alt=1&carry=80)　[试走 108 ㎡ 留宿状态](https://curforever.github.io/future-home/?plan=practical&path=guest&carry=80)
 
-两套阳台的衣物都挂在靠窗一侧。点开[理想版晾衣架](https://curforever.github.io/future-home/?room=balcony&scene=walk&angle=laundry&use=8)或[实用版晾衣架](https://curforever.github.io/future-home/?plan=practical&room=balcony&scene=walk&angle=laundry&use=8)，可在洗衣机旁试升降。下停时靠过道的最低挂孔距地约 1.88 米，实际停位应按家人的身高和抬手够得到的位置设置。
+80 厘米的圆圈在门开 80° 的两条入户路线上都会触到换鞋区。换到 90° 路线后可以通过。实用版进门时经过膝脚、收起客床后经过书架，模拟圆的外缘离障碍最近都不足 1 厘米，界面会以琥珀色提示。搬大件时建议错开换鞋，提前挪开小件家具。两套书房铺好床后，80 厘米的圆圈都会在床侧转弯时停下。图上标注的是局部间距，不能用某一处的数字代替整段路的宽度。
 
-尺寸按模型中所述位置估算。人、窗帘和临时堆放的物品都会占空间。打开「室内图」会切到固定取景，想试家具请返回模型。
+### 餐厅和玄关
+
+[170 ㎡ 餐椅](https://curforever.github.io/future-home/?room=dining&scene=walk&angle=aisle&use=65537)　[108 ㎡ 餐椅](https://curforever.github.io/future-home/?plan=practical&room=dining&scene=walk&angle=aisle&use=65537)　[170 ㎡ 餐边柜](https://curforever.github.io/future-home/?room=dining&scene=walk&angle=buffet)　[108 ㎡ 餐边柜](https://curforever.github.io/future-home/?plan=practical&room=dining&scene=walk&angle=buffet)
+
+轻点椅背试拉椅，或点「换位置」来到餐边柜，点「移开柜门」取用餐盘和茶罐。柜门沿台面下方横移。取物的人仍然要占用过道。
+
+- **170 ㎡**　从玄关走到客厅时，经过卡座背侧的转角，局部约 1.24 米。餐椅朝另一侧拉出 40 厘米，椅后到柜台边约 95 厘米。多拉出 10 厘米就只剩约 85 厘米。建议端菜和取物错开。次卧铺床时，阅读椅先移到书架边，床侧至书桌最近约 75 厘米。
+- **108 ㎡**　坐凳向屋内移，对面的鞋架做薄。有人换鞋时，膝前局部约 91 厘米。小餐边柜收至厨房门边，餐桌两端分别留约 60 和 59 厘米。靠墙坐垫更宽，端部最窄约 52 和 51 厘米，需要侧身入座。回卧室走南侧。书房铺床前，一把椅子收到桌下，另一把移到书架旁，床沿和书桌相距约 1.03 米。
+
+[理想版洗烘区](https://curforever.github.io/future-home/?room=balcony&scene=walk&angle=laundry&use=8)　[实用版洗烘区](https://curforever.github.io/future-home/?plan=practical&room=balcony&scene=walk&angle=laundry&use=8)
+
+双杆靠窗布置，170 ㎡ 的杆身约 4.50 米，108 ㎡ 约 2.90 米。降下后架底离地约 1.88 米，衣物还会垂到下方。实用版客厅茶几到电视柜约 1 米，阳台移门叠起后，门框到门扇约 1.43 米。
 
 ## 选整屋风格，或自己搭配
 
@@ -61,7 +76,7 @@
 
 ## 手机和分享
 
-手机默认按横屏排版，右上角可以切回竖屏。轻点「…」唤回工具栏。点相机可保存 PNG，或点「手机查看」生成当前画面的二维码。漫游二维码会记住站位、朝向、缩放、日夜、搭配和家具状态。二维码下方可以切换网址。
+手机默认按横屏排版，右上角可以切回竖屏。轻点「…」唤回工具栏。点相机可保存 PNG，或点「手机查看」生成当前画面的二维码。漫游二维码会记住站位、朝向、缩放、日夜、搭配和家具状态。二维码下方可以切换网址。网络版也会同步地址栏，操作结束后复制当前网址，就能分享该户型、视角和家具状态。选择「动线」时，保存的图片包含户型和模拟条件。
 
 在支持离线保存的浏览器里，点相机选择「离线保存两套 3D」。完成后可在同一浏览器断网打开、切换户型、进屋和操作家具。网页里的高清室内图仍需联网。浏览器清理缓存后需要重新保存。
 
